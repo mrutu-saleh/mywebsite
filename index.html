@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="static/style.css">
+  <title>settings</title>
+</head>
+
+<body>
+  
+<div class="container">
+  <h3>Profile settings</h3>
+  <form action="" method="post">
+    {%csrf_token%}
+    <label for="">Name</label>
+    <input type="name" name="name" placeholder="Enter your name" required>
+     <label for="">Email</label>
+    <input type="email" name="email" placeholder="Enter your email" required>
+     <label for="">Phone</label>
+    <input type="phone" name="phone" placeholder="Enter your phone number" required>
+ 
+  
+      <h3>Password & security</h3>
+      <label for="">New Password</label>
+      <input type="password" name="password2" placeholder="Enter new password" required>
+      <p><input type="checkbox" name="" id="">Enable Two-factor authentication (2FA)</p>
+    
+ 
+<h3>Payment settings</h3>
+<p>Mobile money / Payment method</p>
+<input type="payment" name="payment" placeholder="Enter your payment details" required>
+<p><input type="checkbox" name="" id="">Enable auto-topup</p>
+
+<h3>Notifications</h3>
+<p><input type="checkbox" name="" id="">Packages Expiry Alerts</p>
+<p><input type="checkbox" name="" id="">Promotion Alerts</p>
+<p><input type="checkbox" name="" id="">Pending payments Alerts</p>
+<button type="submit">Update informations</button>
+  </form>
+</div>
+</body>
+</html>
